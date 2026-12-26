@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[62221,["/_next/static/chunks/2648cdc43f56f7be.js"],"ViewportBoundary"]
+3:I[62221,["/_next/static/chunks/2648cdc43f56f7be.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[75556,["/_next/static/chunks/2648cdc43f56f7be.js"],"IconMark"]
+0:{"buildId":"DjKrhm3Cin5EeB4wll1d8","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"}],["$","meta","2",{"name":"theme-color","content":"#6c3bff"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"校园跑模拟器 | GOSPEL"}],["$","meta","1",{"name":"description","content":"GOSPEL 出品：三跑道 3D 校园跑酷，换道肘击、跳跃飞踢、滑铲避障与曼巴精神。"}],["$","meta","2",{"name":"application-name","content":"校园跑模拟器"}],["$","meta","3",{"name":"keywords","content":"校园跑模拟器,GOSPEL,3D 跑酷,校园游戏,休闲游戏"}],["$","link","4",{"rel":"icon","href":"/gospel-icon.svg"}],["$","$L5","5",{}]]}]}]}],null]}],"loading":null,"isPartial":false}
